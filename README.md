@@ -1,6 +1,6 @@
 # Tugas-3
 codingan Tugas 3 pbo
-maaf buk di bagian behavior usernya tadi salah buat 
+mohon maaf buk di word hasil kerja bagian behavior usernya tadi salah buat 
 yang benar ini
 describe_user
 greet_user
